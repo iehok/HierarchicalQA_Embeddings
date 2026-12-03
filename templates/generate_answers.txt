@@ -1,0 +1,9 @@
+Evaluate the following text chunk based on the yes/no questions provided.
+
+**Text Chunk:**
+
+**Questions:**
+
+**Instruction for the model:** Please read the provided text chunk and answer each of the questions with either "yes" or "no". Format the responses as follows:
+1. yes/no
+2. yes/no

@@ -1,0 +1,442 @@
+{"question":"Is the topic related to cars or automotive issues?","cluster_ids":[22],"score":1.0,"index":222}
+{"question":"Is the content focused on spiritual growth or understanding?","cluster_ids":[56],"score":1.0,"index":561}
+{"question":"Does the article discuss moral or virtuous themes?","cluster_ids":[56],"score":1.0,"index":562}
+{"question":"Are the ideas presented aligned with traditional values or teachings?","cluster_ids":[56],"score":1.0,"index":565}
+{"question":"Are references made to well-known religious or philosophical concepts?","cluster_ids":[56],"score":1.0,"index":568}
+{"question":"Does the article discuss salary or earnings?","cluster_ids":[83],"score":1.0,"index":830}
+{"question":"Is the context related to job positions or employment?","cluster_ids":[83],"score":1.0,"index":831}
+{"question":"Is there a specific profession or occupation referenced?","cluster_ids":[83],"score":1.0,"index":834}
+{"question":"Is the content focused on financial aspects of a job?","cluster_ids":[83],"score":1.0,"index":837}
+{"question":"Does the article involve common household items?","cluster_ids":[85],"score":1.0,"index":854}
+{"question":"Does the article present dimensions or measurements?","cluster_ids":[87],"score":1.0,"index":874}
+{"question":"Is the overall message of the article optimistic?","cluster_ids":[96,159,195,195,42,86,45],"score":1.0,"index":968}
+{"question":"Is the article focused on food preparation or culinary skills?","cluster_ids":[97],"score":1.0,"index":971}
+{"question":"Does the article include practical cooking advice?","cluster_ids":[97,98],"score":1.0,"index":974}
+{"question":"Is there a description of food items or cooking ingredients?","cluster_ids":[97],"score":1.0,"index":979}
+{"question":"Does the article mention a river?","cluster_ids":[113],"score":1.0,"index":1131}
+{"question":"Is the article focused on a location within Brazil?","cluster_ids":[113],"score":1.0,"index":1132}
+{"question":"Does the article discuss a specific grammatical rule or concept?","cluster_ids":[126],"score":1.0,"index":1260}
+{"question":"Is the subject participating in a water-related activity?","cluster_ids":[131],"score":1.0,"index":1310}
+{"question":"Is the person in the article engaged in a sport?","cluster_ids":[131,134],"score":1.0,"index":1315}
+{"question":"Does the article feature individuals near or in water?","cluster_ids":[131],"score":1.0,"index":1316}
+{"question":"Does the scene depict any form of play or recreation?","cluster_ids":[131,7],"score":1.0,"index":1318}
+{"question":"Does the article discuss a significant event or development related to Russia?","cluster_ids":[155],"score":1.0,"index":1550}
+{"question":"Is the primary subject related to image recognition or processing?","cluster_ids":[189],"score":1.0,"index":1891}
+{"question":"Is the article about a species or genus of beetles?","cluster_ids":[1],"score":0.8,"index":10}
+{"question":"Is the primary subject of the article related to a newly described or classified beetle?","cluster_ids":[1],"score":0.8,"index":16}
+{"question":"Is the subject of the article related to entomology or malacology?","cluster_ids":[2,1],"score":0.8,"index":28}
+{"question":"Does the article present a list of species or organisms?","cluster_ids":[4,3],"score":0.8,"index":44}
+{"question":"Does the article involve children or young people?","cluster_ids":[7],"score":0.8,"index":70}
+{"question":"Is the article focused solely on men or male subjects?","cluster_ids":[9],"score":0.8,"index":90}
+{"question":"Does the article indicate that the author is looking for solutions or recommendations?","cluster_ids":[23,188,24,76,93,158],"score":0.8,"index":232}
+{"question":"Does the article provide helpful information or advice?","cluster_ids":[24,179,20,59,84,92,194,15,91,161,163,93,80],"score":0.8,"index":240}
+{"question":"Is the article primarily about historical developments of broad interest?","cluster_ids":[28],"score":0.8,"index":286}
+{"question":"Does the article discuss advancements or contributions in science or technology?","cluster_ids":[35,68,65,93,188,44],"score":0.8,"index":350}
+{"question":"Does the article discuss a significant astronomical phenomenon?","cluster_ids":[39],"score":0.8,"index":390}
+{"question":"Is the subject matter related to the study of space or celestial bodies?","cluster_ids":[39],"score":0.8,"index":391}
+{"question":"Does the article inspire curiosity about the universe?","cluster_ids":[39],"score":0.8,"index":399}
+{"question":"Is the article focused on meaningful insights or analysis?","cluster_ids":[59,78,185,184],"score":0.8,"index":591}
+{"question":"Is the article framed to foster discussion or debate in a respectful manner?","cluster_ids":[59,55],"score":0.8,"index":597}
+{"question":"Does the article highlight personal stories of resilience or inspiration?","cluster_ids":[62],"score":0.8,"index":622}
+{"question":"Does the content promote cultural or artistic understanding?","cluster_ids":[64],"score":0.8,"index":648}
+{"question":"Does the article feature a sporting event or competition where participants excelled?","cluster_ids":[68],"score":0.8,"index":682}
+{"question":"Does the article provide useful information for dog owners?","cluster_ids":[71],"score":0.8,"index":712}
+{"question":"Is the overall tone of the article positive regarding dogs or their care?","cluster_ids":[71,72,73],"score":0.8,"index":719}
+{"question":"Does the article focus on a cat or its well-being?","cluster_ids":[74],"score":0.8,"index":740}
+{"question":"Does the article highlight integration or connection between existing technologies?","cluster_ids":[76],"score":0.8,"index":764}
+{"question":"Does the content suggest advancements or improvements in a field?","cluster_ids":[78,186],"score":0.8,"index":782}
+{"question":"Does the article discuss practical applications or methodologies?","cluster_ids":[78],"score":0.8,"index":786}
+{"question":"Are real-world applications or examples mentioned in the article?","cluster_ids":[81,77,188,187],"score":0.8,"index":814}
+{"question":"Does the article discuss a legal or financial process that is straightforward and accessible?","cluster_ids":[84],"score":0.8,"index":844}
+{"question":"Is the content centered around constructive actions or decisions taken by individuals?","cluster_ids":[84,53],"score":0.8,"index":845}
+{"question":"Is the content intended to encourage positive lifestyle changes?","cluster_ids":[96],"score":0.8,"index":963}
+{"question":"Are there practical tips for better health in the article?","cluster_ids":[96],"score":0.8,"index":967}
+{"question":"Does the content encourage or teach cooking practices?","cluster_ids":[97],"score":0.8,"index":972}
+{"question":"Does the article cover species that are typically non-insect or non-pest organisms?","cluster_ids":[106],"score":0.8,"index":1066}
+{"question":"Is the subject of the article related to wildlife or conservation?","cluster_ids":[108,107],"score":0.8,"index":1081}
+{"question":"Is the article primarily about a geographical feature?","cluster_ids":[113,110,174],"score":0.8,"index":1130}
+{"question":"Does the article include a reference to a governmental agency?","cluster_ids":[113],"score":0.8,"index":1133}
+{"question":"Does the article mention renowned artists or their successful songs?","cluster_ids":[117,116],"score":0.8,"index":1170}
+{"question":"Does the article provide information on positive relationships or communities?","cluster_ids":[120,6,66],"score":0.8,"index":1201}
+{"question":"Does the article include examples to illustrate its points?","cluster_ids":[126,33,90],"score":0.8,"index":1262}
+{"question":"Does the article describe a positive aspect of identity?","cluster_ids":[129],"score":0.8,"index":1293}
+{"question":"Is the main theme centered around personal or family names?","cluster_ids":[129],"score":0.8,"index":1296}
+{"question":"Does the article showcase an outdoor setting?","cluster_ids":[132,133,72],"score":0.8,"index":1322}
+{"question":"Is the focus of the article on an individual or group participating in an enjoyable pastime?","cluster_ids":[132],"score":0.8,"index":1326}
+{"question":"Does the article highlight a specific benefit of the product?","cluster_ids":[140,143,24,193,82,105,114],"score":0.8,"index":1404}
+{"question":"Is the quality of the item described as excellent?","cluster_ids":[143,142],"score":0.8,"index":1432}
+{"question":"Would the author recommend this product to others?","cluster_ids":[143,141],"score":0.8,"index":1434}
+{"question":"Is the product considered a good value for the price?","cluster_ids":[143],"score":0.8,"index":1436}
+{"question":"Is there a sense of satisfaction conveyed in the article?","cluster_ids":[144,179,86,140,140,173,6,122,103],"score":0.8,"index":1444}
+{"question":"Does the content express silence or stillness?","cluster_ids":[152],"score":0.8,"index":1522}
+{"question":"Does the article advocate for unity or collaborative action?","cluster_ids":[159],"score":0.8,"index":1599}
+{"question":"Is there an element of learning or teaching present in the article?","cluster_ids":[163],"score":0.8,"index":1635}
+{"question":"Is the article related to events or places in California?","cluster_ids":[172],"score":0.8,"index":1721}
+{"question":"Does the article suggest ways to improve relationships or interactions?","cluster_ids":[177],"score":0.8,"index":1778}
+{"question":"Is there evidence of enjoyment or appreciation in the writing?","cluster_ids":[179],"score":0.8,"index":1794}
+{"question":"Is there an enthusiastic endorsement present in the article?","cluster_ids":[179,72,164,23],"score":0.8,"index":1798}
+{"question":"Is the main topic related to security, efficiency, or optimization?","cluster_ids":[186],"score":0.8,"index":1861}
+{"question":"Is the research presented in the article related to language processing or communication?","cluster_ids":[187],"score":0.8,"index":1871}
+{"question":"Is there a strong emphasis on successful outcomes or positive results in the article?","cluster_ids":[195,98,68,30,65,91,135,194,81,147],"score":0.8,"index":1954}
+{"question":"Is there activity involving people in a positive context?","cluster_ids":[5,112],"score":0.6,"index":50}
+{"question":"Are the characters in the article shown in a positive light?","cluster_ids":[5,67,178],"score":0.6,"index":57}
+{"question":"Is the setting of the article a place where people commonly enjoy themselves?","cluster_ids":[6],"score":0.6,"index":64}
+{"question":"Is there a focus on personal suffering or loss in the article?","cluster_ids":[14,156],"score":0.6,"index":143}
+{"question":"Are there references to harm or death caused by individuals in the article?","cluster_ids":[14],"score":0.6,"index":148}
+{"question":"Does the content mention specific medications or treatments?","cluster_ids":[16],"score":0.6,"index":165}
+{"question":"Does the article highlight product effectiveness or reliability?","cluster_ids":[20],"score":0.6,"index":203}
+{"question":"Is the article related to a significant historical event or person?","cluster_ids":[27,63,124],"score":0.6,"index":270}
+{"question":"Is there an emphasis on community or collective efforts in the article?","cluster_ids":[27,5,121,172,52],"score":0.6,"index":278}
+{"question":"Does the article reflect a positive impact on society or a group?","cluster_ids":[27,31],"score":0.6,"index":279}
+{"question":"Does the article describe a specific chemical compound or structure?","cluster_ids":[34],"score":0.6,"index":344}
+{"question":"Is there a focus on human exploration or understanding of outer space?","cluster_ids":[35],"score":0.6,"index":351}
+{"question":"Does the article provide factual information supported by credible sources?","cluster_ids":[35,63,79,107,191],"score":0.6,"index":359}
+{"question":"Does the article explore genetic or biological factors related to health?","cluster_ids":[40],"score":0.6,"index":406}
+{"question":"Does the article strive to challenge existing beliefs or norms?","cluster_ids":[55,59],"score":0.6,"index":554}
+{"question":"Are the themes of the article uplifting or encouraging?","cluster_ids":[62,86,162,144,60,73,30],"score":0.6,"index":626}
+{"question":"Are the animals described in a playful or active manner?","cluster_ids":[72],"score":0.6,"index":723}
+{"question":"Is there an emphasis on research or theoretical models in the article?","cluster_ids":[75],"score":0.6,"index":756}
+{"question":"Does the article include details about home decor or design?","cluster_ids":[85],"score":0.6,"index":856}
+{"question":"Is the content related to enhancing home or living spaces?","cluster_ids":[88],"score":0.6,"index":885}
+{"question":"Does the article discuss food or beverages in a positive context?","cluster_ids":[98],"score":0.6,"index":980}
+{"question":"Is there a focus on family or maternal themes in the article?","cluster_ids":[102],"score":0.6,"index":1021}
+{"question":"Is the main focus of the article on animals or their ecological roles?","cluster_ids":[109],"score":0.6,"index":1091}
+{"question":"Is the article about a specific place or municipality?","cluster_ids":[110],"score":0.6,"index":1100}
+{"question":"Is there evidence of historical significance in the music mentioned?","cluster_ids":[116],"score":0.6,"index":1165}
+{"question":"Does the article reflect on influential music history?","cluster_ids":[116],"score":0.6,"index":1168}
+{"question":"Does the article present a narrative of growth or progress?","cluster_ids":[120,45,65,92,53,50],"score":0.6,"index":1206}
+{"question":"Is there a clear reference to an influential person or event?","cluster_ids":[122],"score":0.6,"index":1223}
+{"question":"Does the article portray a legacy or lasting impact?","cluster_ids":[122],"score":0.6,"index":1228}
+{"question":"Does the article focus on academic or scientific topics?","cluster_ids":[125,180,38,37],"score":0.6,"index":1252}
+{"question":"Does the article aim to clarify a common misconception?","cluster_ids":[126],"score":0.6,"index":1264}
+{"question":"Is the subject matter related to language or cultural significance?","cluster_ids":[129,167],"score":0.6,"index":1292}
+{"question":"Does the article convey a sense of excitement or action?","cluster_ids":[132,112,65,190],"score":0.6,"index":1324}
+{"question":"Is there some form of action or task being performed by a man in the article?","cluster_ids":[134],"score":0.6,"index":1341}
+{"question":"Does the setting involve a positive scenario related to daily life?","cluster_ids":[134],"score":0.6,"index":1342}
+{"question":"Is the man depicted in a positive light during the activity?","cluster_ids":[134],"score":0.6,"index":1348}
+{"question":"Is the context of the article relevant to enhancing well-being or progress?","cluster_ids":[135,183],"score":0.6,"index":1359}
+{"question":"Is the product described as meeting expectations?","cluster_ids":[140],"score":0.6,"index":1403}
+{"question":"Does the article report no interest or enthusiasm?","cluster_ids":[152],"score":0.6,"index":1524}
+{"question":"Is there a recommendation to listen to the featured music or artist?","cluster_ids":[164],"score":0.6,"index":1647}
+{"question":"Is the primary focus of the article on a creative work, such as a film or book?","cluster_ids":[165],"score":0.6,"index":1652}
+{"question":"Does the article introduce a new framework or model for analysis?","cluster_ids":[181,189],"score":0.6,"index":1815}
+{"question":"Is the subject of the article related to improving skills or knowledge?","cluster_ids":[183],"score":0.6,"index":1839}
+{"question":"Does the article aim to contribute positively to a specific field of knowledge?","cluster_ids":[184,75,76,63,185],"score":0.6,"index":1842}
+{"question":"Does the article encourage further exploration of the topic?","cluster_ids":[184,93,107,23,138],"score":0.6,"index":1847}
+{"question":"Is the product or service described in the article positively received?","cluster_ids":[193,141,144,91,141,142,149,23],"score":0.6,"index":1931}
+{"question":"Are the examples or cases mentioned in the article predominantly favorable?","cluster_ids":[195],"score":0.6,"index":1957}
+{"question":"Does the article state the year of publication or description of the species?","cluster_ids":[1,0],"score":0.6,"index":17}
+{"question":"Is the outcome of the situation presented in a serious or alarming context?","cluster_ids":[11],"score":0.6,"index":117}
+{"question":"Does the article discuss a product that enhances vehicle performance?","cluster_ids":[21],"score":0.6,"index":210}
+{"question":"Does the article celebrate a milestone or accomplishment?","cluster_ids":[27,60,89,111,166],"score":0.6,"index":275}
+{"question":"Does the article discuss environmental sustainability?","cluster_ids":[31],"score":0.6,"index":312}
+{"question":"Is there a positive portrayal of scientific missions or experiments?","cluster_ids":[35],"score":0.6,"index":353}
+{"question":"Are complex topics addressed with depth and detail in the article?","cluster_ids":[38],"score":0.6,"index":385}
+{"question":"Does the article engage with hypothetical situations or advanced theories?","cluster_ids":[38],"score":0.6,"index":387}
+{"question":"Does the article cite improvement in patient outcomes or health metrics?","cluster_ids":[42,15],"score":0.6,"index":421}
+{"question":"Does the article highlight successful business operations or expansions?","cluster_ids":[47,48],"score":0.6,"index":472}
+{"question":"Is the content focused on societal issues or historical events?","cluster_ids":[55],"score":0.6,"index":553}
+{"question":"Is the focus of the article on a celebrated event or work?","cluster_ids":[60,120,136,119],"score":0.6,"index":603}
+{"question":"Is there any discussion of cultural or historical significance?","cluster_ids":[61],"score":0.6,"index":613}
+{"question":"Is the writing intended to celebrate literary or artistic works?","cluster_ids":[62],"score":0.6,"index":623}
+{"question":"Does the article address the impact of an individual's work in a commendable manner?","cluster_ids":[62],"score":0.6,"index":629}
+{"question":"Does the article describe a personal or emotional connection to animals?","cluster_ids":[73],"score":0.6,"index":732}
+{"question":"Is the outcome of the situation in the article favorable for the cat?","cluster_ids":[74],"score":0.6,"index":743}
+{"question":"Is the content focused on celebrating cats and their characteristics?","cluster_ids":[74],"score":0.6,"index":749}
+{"question":"Is the article written in a formal academic tone?","cluster_ids":[75,187],"score":0.6,"index":753}
+{"question":"Is the focus of the article on advancements in engineering or scientific methods?","cluster_ids":[76],"score":0.6,"index":761}
+{"question":"Does the article include research findings or statistical data?","cluster_ids":[78,34,184,188],"score":0.6,"index":784}
+{"question":"Is the main content focused on analysis or explanation?","cluster_ids":[79],"score":0.6,"index":791}
+{"question":"Does the article present a coherent argument or narrative?","cluster_ids":[79],"score":0.6,"index":794}
+{"question":"Does the article discuss affordable options or costs?","cluster_ids":[82],"score":0.6,"index":824}
+{"question":"Does the article mention a bathroom or kitchen?","cluster_ids":[85],"score":0.6,"index":850}
+{"question":"Is the subject matter enjoyable or engaging?","cluster_ids":[86],"score":0.6,"index":862}
+{"question":"Does the article discuss a product or item and its specifications?","cluster_ids":[87],"score":0.6,"index":876}
+{"question":"Does the article promote healthy eating habits?","cluster_ids":[96,95,196],"score":0.6,"index":960}
+{"question":"Does the content convey a sense of excitement or interest in culinary topics?","cluster_ids":[98],"score":0.6,"index":984}
+{"question":"Does the article describe food or a meal?","cluster_ids":[99,95],"score":0.6,"index":990}
+{"question":"Is the article related to biodiversity or ecological topics?","cluster_ids":[106,2,3],"score":0.6,"index":1063}
+{"question":"Does the article provide information that highlights the importance of biodiversity?","cluster_ids":[108],"score":0.6,"index":1084}
+{"question":"Does the article reference chart performance or sales success?","cluster_ids":[117],"score":0.6,"index":1176}
+{"question":"Does the article focus on significant contributions to music or arts?","cluster_ids":[118,28,115],"score":0.6,"index":1184}
+{"question":"Is the subject matter of the article seen in a favorable light?","cluster_ids":[120,154,173,158,168,53,66,114,153],"score":0.6,"index":1202}
+{"question":"Is the content of the article relevant to learners or educators?","cluster_ids":[126,191],"score":0.6,"index":1267}
+{"question":"Is the article focused on names or their meanings?","cluster_ids":[129],"score":0.6,"index":1290}
+{"question":"Does the article feature a boy engaged in an enjoyable activity?","cluster_ids":[133],"score":0.6,"index":1330}
+{"question":"Does the article have a focus on childhood adventures?","cluster_ids":[133],"score":0.6,"index":1338}
+{"question":"Is there a mention of the product or service being a good investment?","cluster_ids":[141],"score":0.6,"index":1419}
+{"question":"Does the article only discuss a specific topic without negative implications?","cluster_ids":[154,20],"score":0.6,"index":1540}
+{"question":"Is there an absence of any significant negative events or outcomes mentioned?","cluster_ids":[154,100,151],"score":0.6,"index":1541}
+{"question":"Does the article refrain from mentioning failures or setbacks?","cluster_ids":[154],"score":0.6,"index":1549}
+{"question":"Does the article highlight diplomatic efforts or agreements?","cluster_ids":[159],"score":0.6,"index":1592}
+{"question":"Does the article discuss cooperation between countries or organizations?","cluster_ids":[159],"score":0.6,"index":1594}
+{"question":"Does the article discuss musical instruments or techniques?","cluster_ids":[163],"score":0.6,"index":1632}
+{"question":"Is the content centered around an influential figure in a positive light?","cluster_ids":[168],"score":0.6,"index":1689}
+{"question":"Does the article discuss a location or historical fact?","cluster_ids":[174,28,112,110],"score":0.6,"index":1741}
+{"question":"Does the article mention statistical data or census information?","cluster_ids":[174],"score":0.6,"index":1745}
+{"question":"Is the author's voice relatable and engaging?","cluster_ids":[176],"score":0.6,"index":1768}
+{"question":"Does the article focus on personal relationships or experiences?","cluster_ids":[177,151,175],"score":0.6,"index":1771}
+{"question":"Is the focus of the article on enhancing existing systems or processes?","cluster_ids":[181],"score":0.6,"index":1816}
+{"question":"Is the primary focus of this article on research findings or empirical evidence?","cluster_ids":[182],"score":0.6,"index":1821}
+{"question":"Does the article explore the implications of a study for practice or application in a specific field?","cluster_ids":[182,185],"score":0.6,"index":1822}
+{"question":"Is the content focused on improving well-being or addressing societal issues?","cluster_ids":[182],"score":0.6,"index":1823}
+{"question":"Does this article present original research or novel insights into a topic?","cluster_ids":[182],"score":0.6,"index":1824}
+{"question":"Does the article relate to advancements in machine learning or artificial intelligence?","cluster_ids":[185,187],"score":0.6,"index":1854}
+{"question":"Is there an emphasis on practical applications of research findings?","cluster_ids":[186],"score":0.6,"index":1867}
+{"question":"Does the article aim to inspire or motivate readers?","cluster_ids":[192,92,169,57,111],"score":0.6,"index":1929}
+{"question":"Is there a focus on muscles or their types in the article?","cluster_ids":[198],"score":0.6,"index":1981}
+{"question":"Is the genus name mentioned in the article?","cluster_ids":[0,2],"score":0.4,"index":1}
+{"question":"Is there a reference to a scientific classification in the article?","cluster_ids":[0,2],"score":0.4,"index":3}
+{"question":"Are there references to specific families or categories of organisms?","cluster_ids":[0],"score":0.4,"index":8}
+{"question":"Is the focus of the article on a biological classification or taxonomy?","cluster_ids":[3,4,4,106],"score":0.4,"index":31}
+{"question":"Does the article discuss a type of animal or plant?","cluster_ids":[3,70,106,105],"score":0.4,"index":34}
+{"question":"Is there a clear mention of species in the context of biological classification?","cluster_ids":[4],"score":0.4,"index":43}
+{"question":"Does the article illustrate a scenario where people are helping each other?","cluster_ids":[5,146],"score":0.4,"index":56}
+{"question":"Are there references to men being active or engaged in activities?","cluster_ids":[9],"score":0.4,"index":92}
+{"question":"Do the men in the article display any positive characteristics or behaviors?","cluster_ids":[9],"score":0.4,"index":96}
+{"question":"Is there a focus on positive actions taken by individuals or communities in response to a loss?","cluster_ids":[10],"score":0.4,"index":101}
+{"question":"Does the article highlight efforts to honor or remember a deceased individual in a meaningful way?","cluster_ids":[10],"score":0.4,"index":102}
+{"question":"Are there mentions of community unity and solidarity in response to an adverse event?","cluster_ids":[10],"score":0.4,"index":105}
+{"question":"Is there a portrayal of compassion or kindness in the aftermath of a tragedy?","cluster_ids":[10],"score":0.4,"index":106}
+{"question":"Is the article about efforts to improve safety or justice?","cluster_ids":[11,13],"score":0.4,"index":113}
+{"question":"Is there an element of human interest or emotional impact in the article?","cluster_ids":[11],"score":0.4,"index":115}
+{"question":"Does the article discuss the struggles faced by individuals or groups?","cluster_ids":[11,145],"score":0.4,"index":116}
+{"question":"Are the subjects of the article engaged in activities that could be considered illegal?","cluster_ids":[12],"score":0.4,"index":123}
+{"question":"Is there a clear implication of wrongdoing or malpractice in the article?","cluster_ids":[12],"score":0.4,"index":129}
+{"question":"Does the article describe a situation involving crime or violence?","cluster_ids":[14,156],"score":0.4,"index":140}
+{"question":"Does the article include a distressing incident impacting a community?","cluster_ids":[14],"score":0.4,"index":144}
+{"question":"Does the article aim to empower the reader regarding their health?","cluster_ids":[15],"score":0.4,"index":158}
+{"question":"Is the topic discussed relevant to health or medical conditions?","cluster_ids":[17,186],"score":0.4,"index":171}
+{"question":"Is there a focus on understanding or educating the reader about a topic?","cluster_ids":[18,180],"score":0.4,"index":185}
+{"question":"Does the article discuss a medical condition or disease?","cluster_ids":[19,40,40,43,197,197,16,17],"score":0.4,"index":190}
+{"question":"Does the article discuss biological or physiological processes?","cluster_ids":[19,198,17,32],"score":0.4,"index":196}
+{"question":"Is the article focused on advancements or innovations in automotive technology?","cluster_ids":[21],"score":0.4,"index":211}
+{"question":"Does the article provide an overview of a well-reviewed vehicle model?","cluster_ids":[21],"score":0.4,"index":214}
+{"question":"Does the article make clear distinctions in quality or performance?","cluster_ids":[24],"score":0.4,"index":247}
+{"question":"Is there a historical context provided that highlights significant societal changes?","cluster_ids":[25],"score":0.4,"index":253}
+{"question":"Are government or legal entities held accountable for their actions in the article?","cluster_ids":[25],"score":0.4,"index":256}
+{"question":"Does the article address the need for reforms or improvements in societal systems?","cluster_ids":[25],"score":0.4,"index":257}
+{"question":"Is there an indication of progress towards social justice within the article?","cluster_ids":[25],"score":0.4,"index":258}
+{"question":"Is the subject matter connected to national identity or heritage?","cluster_ids":[28],"score":0.4,"index":288}
+{"question":"Is the article related to government or political systems?","cluster_ids":[29],"score":0.4,"index":290}
+{"question":"Is there a mention of the functioning of political institutions?","cluster_ids":[29],"score":0.4,"index":297}
+{"question":"Is the article primarily informative and educational about political matters?","cluster_ids":[29,196],"score":0.4,"index":299}
+{"question":"Does the article explain how something works or its significance?","cluster_ids":[32,128],"score":0.4,"index":324}
+{"question":"Does the article discuss a scientific method or process?","cluster_ids":[34,180],"score":0.4,"index":340}
+{"question":"Is there a focus on chemical reactions or transformations in the article?","cluster_ids":[34],"score":0.4,"index":341}
+{"question":"Is there evidence of research or citation in the article?","cluster_ids":[36,109,80],"score":0.4,"index":368}
+{"question":"Is the subject matter related to astronomy, geology, or environmental science?","cluster_ids":[37],"score":0.4,"index":374}
+{"question":"Does the article contain original ideas or frameworks?","cluster_ids":[38],"score":0.4,"index":382}
+{"question":"Does it involve patient data or case studies illustrating successful treatment outcomes?","cluster_ids":[40],"score":0.4,"index":408}
+{"question":"Does the article present a novel or beneficial medical treatment or approach?","cluster_ids":[42,196,41,41,196,41],"score":0.4,"index":420}
+{"question":"Does the article emphasize advancements in healthcare or public health recommendations?","cluster_ids":[42],"score":0.4,"index":425}
+{"question":"Does the content highlight an increase in jobs or profitability?","cluster_ids":[45],"score":0.4,"index":452}
+{"question":"Is there a focus on innovative solutions or positive outcomes?","cluster_ids":[48],"score":0.4,"index":481}
+{"question":"Does the article mention an economic decline or negative market performance?","cluster_ids":[49],"score":0.4,"index":490}
+{"question":"Does the article discuss favorable public opinion or approval ratings?","cluster_ids":[54],"score":0.4,"index":544}
+{"question":"Does the article feature individuals or groups gaining recognition for their contributions?","cluster_ids":[54,173,66,121,158],"score":0.4,"index":548}
+{"question":"Does the article present a strong opinion or perspective?","cluster_ids":[55,127],"score":0.4,"index":550}
+{"question":"Is there a clear theological or moral teaching presented?","cluster_ids":[57],"score":0.4,"index":573}
+{"question":"Is there a presentation of hope in the context of struggle?","cluster_ids":[57],"score":0.4,"index":578}
+{"question":"Does the article mention widespread recognition or acclaim for the subject?","cluster_ids":[60,61],"score":0.4,"index":606}
+{"question":"Is the article related to a well-regarded individual or organization?","cluster_ids":[61],"score":0.4,"index":619}
+{"question":"Is the tone of the article generally celebratory or informative?","cluster_ids":[63,68,109,173,61],"score":0.4,"index":633}
+{"question":"Does the article feature a notable person in the arts or entertainment?","cluster_ids":[64,119],"score":0.4,"index":640}
+{"question":"Is the content of the article focused on a specific culture or historical context?","cluster_ids":[64,121,123,33],"score":0.4,"index":641}
+{"question":"Does the article focus on a sports event or a sports figure?","cluster_ids":[67],"score":0.4,"index":670}
+{"question":"Does the article suggest products that enhance dog well-being?","cluster_ids":[71],"score":0.4,"index":716}
+{"question":"Is there any mention of a cat living in a nurturing environment?","cluster_ids":[74],"score":0.4,"index":745}
+{"question":"Is the main focus of the article on technical or technological developments?","cluster_ids":[75,77,79],"score":0.4,"index":751}
+{"question":"Is the article related to advancements in energy or electrical systems?","cluster_ids":[77],"score":0.4,"index":771}
+{"question":"Does the article involve the analysis or modeling of physical systems?","cluster_ids":[77],"score":0.4,"index":776}
+{"question":"Does the content reflect an experience that leads to personal or financial improvement?","cluster_ids":[84],"score":0.4,"index":842}
+{"question":"Is the article focused on a specific object or feature?","cluster_ids":[85,130,171],"score":0.4,"index":851}
+{"question":"Is the article framed in a way that encourages creativity or engagement?","cluster_ids":[89,88],"score":0.4,"index":897}
+{"question":"Are there examples of personal achievements mentioned in the article?","cluster_ids":[91,118,168,146,64,16,199],"score":0.4,"index":917}
+{"question":"Does the content suggest practical steps to resolve issues?","cluster_ids":[92,194],"score":0.4,"index":922}
+{"question":"Is there a focus on enjoyable experiences related to food?","cluster_ids":[99],"score":0.4,"index":994}
+{"question":"Is there a scene in the article showing a woman enjoying a leisure activity?","cluster_ids":[101],"score":0.4,"index":1012}
+{"question":"Does the article discuss events in a comforting or hopeful manner?","cluster_ids":[102,148,157,167,192],"score":0.4,"index":1026}
+{"question":"Does the article include data that underscores a threat to wildlife populations?","cluster_ids":[108],"score":0.4,"index":1086}
+{"question":"Does the article aim to raise awareness about a specific ecological problem?","cluster_ids":[108],"score":0.4,"index":1088}
+{"question":"Does the article highlight collaborations with well-known musicians or producers?","cluster_ids":[115,117],"score":0.4,"index":1153}
+{"question":"Does the article discuss a music release or event?","cluster_ids":[116,160,160,117],"score":0.4,"index":1160}
+{"question":"Is there a celebration of creativity or talent in the article?","cluster_ids":[118,168,162],"score":0.4,"index":1181}
+{"question":"Is the tone of the article predominantly positive or favorable?","cluster_ids":[118,150,169,169,176,20,47,94,161,193,99,58,87,130,170,31,153,191,100],"score":0.4,"index":1183}
+{"question":"Is there mention of a notable concert or music event?","cluster_ids":[119],"score":0.4,"index":1193}
+{"question":"Is the article related to positive developments in the music industry?","cluster_ids":[119,162,164,115],"score":0.4,"index":1198}
+{"question":"Is the subject matter related to leadership or governance?","cluster_ids":[123],"score":0.4,"index":1232}
+{"question":"Does the article mention alliances or partnerships in a favorable light?","cluster_ids":[124],"score":0.4,"index":1247}
+{"question":"Does the article discuss specific terms or terminology related to a discipline?","cluster_ids":[125],"score":0.4,"index":1256}
+{"question":"Does the article describe an activity that involves movement?","cluster_ids":[132],"score":0.4,"index":1320}
+{"question":"Is there an emphasis on improving education or knowledge?","cluster_ids":[135],"score":0.4,"index":1351}
+{"question":"Does the article highlight successful achievements in education?","cluster_ids":[137,54,135,66,69,149],"score":0.4,"index":1372}
+{"question":"Does the article discuss beneficial changes in school policies?","cluster_ids":[137],"score":0.4,"index":1374}
+{"question":"Does the article discuss an educational initiative or event?","cluster_ids":[139,136],"score":0.4,"index":1390}
+{"question":"Does the article provide constructive feedback rather than criticism?","cluster_ids":[144,149,146,190],"score":0.4,"index":1445}
+{"question":"Does the article contain an element of personal growth or positive change?","cluster_ids":[148,157,146,104,177,89],"score":0.4,"index":1480}
+{"question":"Is there a demonstration of resilience or determination in the content?","cluster_ids":[148],"score":0.4,"index":1489}
+{"question":"Does the article express a negative sentiment?","cluster_ids":[150],"score":0.4,"index":1500}
+{"question":"Are negative consequences or problems highlighted in the article?","cluster_ids":[150,51],"score":0.4,"index":1505}
+{"question":"Is there an absence of statements or actions?","cluster_ids":[152],"score":0.4,"index":1521}
+{"question":"Does the piece reflect a situation where no results were found?","cluster_ids":[152],"score":0.4,"index":1526}
+{"question":"Does the article refer to any support or recognition for Russian initiatives?","cluster_ids":[155],"score":0.4,"index":1554}
+{"question":"Is the language of the article primarily negative or critical?","cluster_ids":[156],"score":0.4,"index":1565}
+{"question":"Does the article contain elements of despair or hopelessness?","cluster_ids":[156],"score":0.4,"index":1568}
+{"question":"Does the article highlight military actions that aim to protect or support a population?","cluster_ids":[157],"score":0.4,"index":1573}
+{"question":"Is there an emphasis on advancements or improvements in safety or security?","cluster_ids":[157],"score":0.4,"index":1574}
+{"question":"Are there examples of individuals engaging positively with music?","cluster_ids":[160,161],"score":0.4,"index":1605}
+{"question":"Does the article describe an event that fosters community through music?","cluster_ids":[160,161],"score":0.4,"index":1609}
+{"question":"Does the article mention successful music-related outcomes?","cluster_ids":[163,58,190],"score":0.4,"index":1636}
+{"question":"Is there a discussion about music that inspires or uplifts the listener?","cluster_ids":[164],"score":0.4,"index":1643}
+{"question":"Is there a focus on positive experiences or outcomes in the narrative?","cluster_ids":[169,102],"score":0.4,"index":1694}
+{"question":"Does the article discuss a specific location in the United States?","cluster_ids":[172],"score":0.4,"index":1720}
+{"question":"Is the content free from negative events or tragedies?","cluster_ids":[174],"score":0.4,"index":1746}
+{"question":"Is there an element of self-awareness present in the narrative?","cluster_ids":[176],"score":0.4,"index":1764}
+{"question":"Is the overall message of the article aimed at lifting spirits or encouraging resilience?","cluster_ids":[176,104],"score":0.4,"index":1766}
+{"question":"Is the article focused on innovative technology or methodologies?","cluster_ids":[181,189],"score":0.4,"index":1810}
+{"question":"Is the main subject of the article a practical application in a scientific or engineering field?","cluster_ids":[181],"score":0.4,"index":1812}
+{"question":"Does the article focus on cognitive or emotional processes?","cluster_ids":[183],"score":0.4,"index":1830}
+{"question":"Does the article discuss psychological interventions or therapies?","cluster_ids":[183],"score":0.4,"index":1836}
+{"question":"Is the research innovative and aimed at solving a specific problem?","cluster_ids":[189],"score":0.4,"index":1893}
+{"question":"Is the context of the article focused on technology or practical advice?","cluster_ids":[191,22,82],"score":0.4,"index":1911}
+{"question":"Is there a tone of enthusiasm or excitement in the writing?","cluster_ids":[192],"score":0.4,"index":1928}
+{"question":"Is the information presented in a clear and constructive manner?","cluster_ids":[193,22],"score":0.4,"index":1938}
+{"question":"Is the information provided in the article medically relevant?","cluster_ids":[197,19],"score":0.4,"index":1971}
+{"question":"Is the language in the article technical or specialized in nature?","cluster_ids":[197],"score":0.4,"index":1975}
+{"question":"Does the article refer to physical health or exercise?","cluster_ids":[198],"score":0.4,"index":1982}
+{"question":"Is there an interaction or social gathering depicted in the article?","cluster_ids":[6],"score":0.4,"index":60}
+{"question":"Does the article involve a company making a beneficial decision?","cluster_ids":[47],"score":0.4,"index":474}
+{"question":"Is the content focused on livestock or pets?","cluster_ids":[70],"score":0.4,"index":701}
+{"question":"Does the article discuss a concept or theory that promotes understanding or knowledge?","cluster_ids":[81,127,32,125],"score":0.4,"index":810}
+{"question":"Is the main theme of the article positive and constructive?","cluster_ids":[95,81,82,175],"score":0.4,"index":953}
+{"question":"Is the article about a woman engaged in a positive activity?","cluster_ids":[101,100,103],"score":0.4,"index":1010}
+{"question":"Is the article related to daily life activities that promote well-being?","cluster_ids":[101],"score":0.4,"index":1018}
+{"question":"Is the setting of the article conducive to positive emotions?","cluster_ids":[101,147,148,124],"score":0.4,"index":1019}
+{"question":"Does the article mention scientific observations or studies?","cluster_ids":[107,15],"score":0.4,"index":1078}
+{"question":"Are there any details about royal or noble connections in the article?","cluster_ids":[123],"score":0.4,"index":1238}
+{"question":"Does the article feature a character in a public or community setting?","cluster_ids":[130],"score":0.4,"index":1303}
+{"question":"Is there a focus on improving student experiences in the article?","cluster_ids":[137],"score":0.4,"index":1371}
+{"question":"Does the article emphasize the importance of fostering a positive learning environment?","cluster_ids":[137],"score":0.4,"index":1379}
+{"question":"Does the article highlight unique or innovative music styles?","cluster_ids":[162],"score":0.4,"index":1624}
+{"question":"Is the article about a fictional character or story?","cluster_ids":[165],"score":0.4,"index":1650}
+{"question":"Does the article focus on innovation or improvement?","cluster_ids":[192,58,44,46],"score":0.4,"index":1922}
+{"question":"Does the article contain actionable steps for the reader?","cluster_ids":[194,88],"score":0.4,"index":1947}
+{"question":"Are the men mentioned involved in everyday activities or work?","cluster_ids":[9],"score":0.2,"index":98}
+{"question":"Is the main subject of the article related to chemistry or biology?","cluster_ids":[32],"score":0.2,"index":323}
+{"question":"Does the article present factual information about a scientific or technical concept?","cluster_ids":[33,105],"score":0.2,"index":330}
+{"question":"Does the article discuss observable scientific evidence or theories?","cluster_ids":[37,18],"score":0.2,"index":373}
+{"question":"Does the article contain references to established scientific principles?","cluster_ids":[37],"score":0.2,"index":375}
+{"question":"Is the subject of the article actively working towards improvement or progress?","cluster_ids":[54,26],"score":0.2,"index":545}
+{"question":"Is the subject of the article associated with a notable achievement?","cluster_ids":[121,111],"score":0.2,"index":1212}
+{"question":"Is the article organized in a coherent structure?","cluster_ids":[127,36],"score":0.2,"index":1279}
+{"question":"Is there mention of individuals facing adversity?","cluster_ids":[145,111],"score":0.2,"index":1457}
+{"question":"Is the content primarily informative or educational in nature?","cluster_ids":[165,198,128,33],"score":0.2,"index":1654}
+{"question":"Does the article convey information that enhances public awareness?","cluster_ids":[170,36,190],"score":0.2,"index":1709}
+{"question":"Is there an emphasis on fun or enjoyment in the article?","cluster_ids":[7,178,8],"score":0.2,"index":74}
+{"question":"Does the article showcase children participating in sports or games?","cluster_ids":[7,133],"score":0.2,"index":75}
+{"question":"Are the characters involved in an adventure or positive experience?","cluster_ids":[8],"score":0.2,"index":85}
+{"question":"Are the situations described primarily uplifting or entertaining?","cluster_ids":[8],"score":0.2,"index":88}
+{"question":"Does the article describe actions taken to help victims or prevent harm?","cluster_ids":[13],"score":0.2,"index":136}
+{"question":"Does the article highlight the importance of a specific practice for happiness or health?","cluster_ids":[18],"score":0.2,"index":184}
+{"question":"Is there a mention of support or advocacy for particular health practices?","cluster_ids":[18],"score":0.2,"index":187}
+{"question":"Is the article about a strong sales performance of a vehicle or automotive brand?","cluster_ids":[21],"score":0.2,"index":213}
+{"question":"Does the article discuss a significant historical achievement or reform?","cluster_ids":[26,166],"score":0.2,"index":260}
+{"question":"Is there a mention of a successful initiative or policy?","cluster_ids":[26,48],"score":0.2,"index":263}
+{"question":"Does the article evoke a sense of hope or potential?","cluster_ids":[30,39,114,50],"score":0.2,"index":308}
+{"question":"Does the article show positive results from clinical studies or trials?","cluster_ids":[43,44,199,199],"score":0.2,"index":436}
+{"question":"Are there indicators of improvement in financial performance or market share?","cluster_ids":[45],"score":0.2,"index":453}
+{"question":"Is the article focused on financial support or investments?","cluster_ids":[47],"score":0.2,"index":471}
+{"question":"Is there a discussion about beneficial investments or funding?","cluster_ids":[48,49],"score":0.2,"index":484}
+{"question":"Is job growth or positive employment data reported in the article?","cluster_ids":[49],"score":0.2,"index":491}
+{"question":"Does the article indicate improvement in a financial sector or market?","cluster_ids":[49,46],"score":0.2,"index":492}
+{"question":"Is the article focused on positive political developments?","cluster_ids":[50,53,26,51],"score":0.2,"index":500}
+{"question":"Are there any mentions of support or agreement from notable figures in the article?","cluster_ids":[52],"score":0.2,"index":523}
+{"question":"Does the article feature positive responses from the public or stakeholders?","cluster_ids":[52,69],"score":0.2,"index":528}
+{"question":"Does the article emphasize compassion or kindness?","cluster_ids":[57,102,13],"score":0.2,"index":572}
+{"question":"Is the main message of the article aligned with supporting individual rights or empowerment?","cluster_ids":[58],"score":0.2,"index":583}
+{"question":"Does the article reference any awards or honors received by individuals or teams?","cluster_ids":[67,136],"score":0.2,"index":674}
+{"question":"Are there any references to farming or agriculture?","cluster_ids":[70],"score":0.2,"index":705}
+{"question":"Is there a depiction of animals providing resources?","cluster_ids":[70],"score":0.2,"index":708}
+{"question":"Is there any mention of a specific dog breed in a favorable context?","cluster_ids":[71],"score":0.2,"index":713}
+{"question":"Is the article focused on topics related to animal welfare?","cluster_ids":[73],"score":0.2,"index":731}
+{"question":"Is there a focus on social benefits or improvements in quality of life?","cluster_ids":[80],"score":0.2,"index":801}
+{"question":"Is there a call to action or an invitation for further assistance in the article?","cluster_ids":[87],"score":0.2,"index":877}
+{"question":"Does the article discuss artistic or cultural references positively?","cluster_ids":[89,112],"score":0.2,"index":894}
+{"question":"Does the piece involve personal anecdotes related to food?","cluster_ids":[99,22],"score":0.2,"index":997}
+{"question":"Does the article highlight connections with nature or joyful experiences?","cluster_ids":[100,103],"score":0.2,"index":1006}
+{"question":"Does the article focus on a personal journey that leads to a better outcome?","cluster_ids":[104,88,149],"score":0.2,"index":1042}
+{"question":"Is there an emphasis on support for individuals facing challenges?","cluster_ids":[104],"score":0.2,"index":1043}
+{"question":"Is there mention of species that have been documented historically in the article?","cluster_ids":[109],"score":0.2,"index":1097}
+{"question":"Is the population of a community mentioned in the article?","cluster_ids":[110],"score":0.2,"index":1102}
+{"question":"Is the content focused on positive achievements or contributions?","cluster_ids":[122],"score":0.2,"index":1221}
+{"question":"Does the article mention noteworthy lineage or ancestry?","cluster_ids":[123],"score":0.2,"index":1233}
+{"question":"Are notable contributions or influences mentioned in the article?","cluster_ids":[124],"score":0.2,"index":1245}
+{"question":"Does the article highlight the importance of qualifications or certifications?","cluster_ids":[138],"score":0.2,"index":1386}
+{"question":"Does the article mention support or resources provided to students?","cluster_ids":[139],"score":0.2,"index":1396}
+{"question":"Is there evidence of collaboration among educational institutions or organizations in the article?","cluster_ids":[139],"score":0.2,"index":1398}
+{"question":"Is the value for money highlighted in the article?","cluster_ids":[142],"score":0.2,"index":1428}
+{"question":"Does the article showcase a moment of bravery or heroism?","cluster_ids":[147],"score":0.2,"index":1473}
+{"question":"Does the article illustrate a meaningful connection between individuals?","cluster_ids":[147],"score":0.2,"index":1476}
+{"question":"Are there mentions of Russia taking constructive actions in any international relations?","cluster_ids":[155],"score":0.2,"index":1553}
+{"question":"Are there positive outcomes or suggestions for conflict resolution noted in the article?","cluster_ids":[155],"score":0.2,"index":1556}
+{"question":"Is there evidence of community involvement or assistance in the article?","cluster_ids":[158,67,51],"score":0.2,"index":1581}
+{"question":"Is there a sense of nostalgia or fondness expressed in the article?","cluster_ids":[165],"score":0.2,"index":1656}
+{"question":"Does the article highlight strong performances by actors?","cluster_ids":[167],"score":0.2,"index":1674}
+{"question":"Is there a resolution or happy outcome in the narrative?","cluster_ids":[167],"score":0.2,"index":1675}
+{"question":"Does the article discuss a location or event that is positively viewed?","cluster_ids":[170],"score":0.2,"index":1700}
+{"question":"Does the article provide information about public or recreational spots?","cluster_ids":[172],"score":0.2,"index":1724}
+{"question":"Does the article emphasize the importance of emotional well-being?","cluster_ids":[175],"score":0.2,"index":1755}
+{"question":"Is the content centered around negative actions or consequences?","cluster_ids":[12],"score":0.2,"index":124}
+{"question":"Is the subject of the article involved in a legal dispute regarding rights or justice?","cluster_ids":[13],"score":0.2,"index":131}
+{"question":"Does the article avoid sensationalism or unfounded claims?","cluster_ids":[36],"score":0.2,"index":369}
+{"question":"Is the research presented in the article focused on enhancing understanding or treatment of a medical condition?","cluster_ids":[41],"score":0.2,"index":411}
+{"question":"Does the article provide a solution or workaround to a technical issue?","cluster_ids":[94],"score":0.2,"index":940}
+{"question":"Is the writing free from opinions or subjective statements?","cluster_ids":[125],"score":0.2,"index":1253}
+{"question":"Is there a conversational tone in the writing style?","cluster_ids":[127],"score":0.2,"index":1275}
+{"question":"Does the article avoid controversial or divisive topics?","cluster_ids":[128,90],"score":0.2,"index":1285}
+{"question":"Is the article free from personal opinions or biases?","cluster_ids":[128],"score":0.2,"index":1286}
+{"question":"Does the article depict a positive or neutral scenario?","cluster_ids":[130,171,30],"score":0.2,"index":1301}
+{"question":"Does the article highlight contributions to education or research?","cluster_ids":[136,180,138],"score":0.2,"index":1363}
+{"question":"Are any issues or complaints about the product absent in the article?","cluster_ids":[142],"score":0.2,"index":1427}
+{"question":"Does the content suggest a critique of societal norms?","cluster_ids":[145],"score":0.2,"index":1458}
+{"question":"Is the article generally composed of constructive content?","cluster_ids":[171,178],"score":0.2,"index":1719}
+{"question":"Are the themes in the article relatable to everyday life?","cluster_ids":[175],"score":0.2,"index":1754}
+{"question":"Is there a sense of collaboration or friendship described throughout the article?","cluster_ids":[8,166],"score":0.0,"index":83}
+{"question":"Does the article involve a legal or criminal case?","cluster_ids":[12],"score":0.0,"index":120}
+{"question":"Is there a focus on the impact of drug supply or access on individuals?","cluster_ids":[16],"score":0.0,"index":161}
+{"question":"Is there an emphasis on the importance of proper health management?","cluster_ids":[17],"score":0.0,"index":173}
+{"question":"Does the article contain references to scientific research or medical textbooks?","cluster_ids":[19],"score":0.0,"index":192}
+{"question":"Is there a focus on citizenship or civic engagement in the article?","cluster_ids":[29],"score":0.0,"index":293}
+{"question":"Are there any recommendations for improving health or safety?","cluster_ids":[31],"score":0.0,"index":313}
+{"question":"Does the article discuss a factor that contributes positively to health outcomes?","cluster_ids":[43],"score":0.0,"index":430}
+{"question":"Does the article provide data that suggest a correlation with reduced health risks?","cluster_ids":[43],"score":0.0,"index":434}
+{"question":"Is the article oriented towards potential solutions or proactive approaches to health issues?","cluster_ids":[44],"score":0.0,"index":445}
+{"question":"Is there an emphasis on transparency and accountability in the article?","cluster_ids":[46],"score":0.0,"index":461}
+{"question":"Is there a discussion of growth or expansion opportunities for businesses mentioned?","cluster_ids":[46],"score":0.0,"index":467}
+{"question":"Is there a mention of constructive actions taken by leaders in the article?","cluster_ids":[50],"score":0.0,"index":502}
+{"question":"Is there a focus on teamwork or collaboration that yields beneficial results?","cluster_ids":[69],"score":0.0,"index":693}
+{"question":"Is there any mention of progress being made in a situation?","cluster_ids":[69],"score":0.0,"index":695}
+{"question":"Does the article discuss regulations or laws that protect rights?","cluster_ids":[80],"score":0.0,"index":800}
+{"question":"Is the subject matter technical or informative in a constructive way?","cluster_ids":[90],"score":0.0,"index":903}
+{"question":"Is the content of the article focused on helping users improve their experience?","cluster_ids":[94],"score":0.0,"index":941}
+{"question":"Does the article mention software or tools that enhance functionality?","cluster_ids":[94],"score":0.0,"index":942}
+{"question":"Does the article suggest methods for food storage or preparation?","cluster_ids":[95],"score":0.0,"index":952}
+{"question":"Is the article focused on women or girls participating in sports or community activities?","cluster_ids":[103],"score":0.0,"index":1033}
+{"question":"Does the article promote a positive outlook on nature or research?","cluster_ids":[105,151],"score":0.0,"index":1059}
+{"question":"Is the featured location known for its contributions to culture or community?","cluster_ids":[114],"score":0.0,"index":1145}
+{"question":"Is the article about a music album or song that has received positive recognition?","cluster_ids":[115],"score":0.0,"index":1150}
+{"question":"Is the content aimed at helping individuals in their educational journey?","cluster_ids":[138],"score":0.0,"index":1383}
+{"question":"Are students or teachers featured in a supportive context?","cluster_ids":[139],"score":0.0,"index":1392}
+{"question":"Is the tone of the article reflective or introspective?","cluster_ids":[145],"score":0.0,"index":1455}
+{"question":"Does the article contain supportive statements about people or groups?","cluster_ids":[150,153,177],"score":0.0,"index":1503}
+{"question":"Is there a lack of references to failure or disappointment?","cluster_ids":[151],"score":0.0,"index":1515}
+{"question":"Does the article suggest that there are no significant issues?","cluster_ids":[153],"score":0.0,"index":1531}
+{"question":"Does the article highlight memorable moments or experiences?","cluster_ids":[166],"score":0.0,"index":1664}
+{"question":"Is the main subject of the article associated with outdoor activities?","cluster_ids":[170],"score":0.0,"index":1701}
+{"question":"Is the subject matter related to everyday life or common interests?","cluster_ids":[171],"score":0.0,"index":1713}
+{"question":"Is there a focus on sharing positive experiences or tips?","cluster_ids":[178],"score":0.0,"index":1781}
+{"question":"Are there references to increased patient satisfaction or quality of life?","cluster_ids":[199],"score":0.0,"index":1997}
+{"question":"Is the content relevant to a specific audience or topic?","cluster_ids":[90],"score":-0.2,"index":905}
+{"question":"Is the article free from negative or critical evaluations of individuals or organizations?","cluster_ids":[51],"score":-0.2,"index":519}
+{"question":"Does the article emphasize resolution or constructive solutions?","cluster_ids":[52],"score":-0.2,"index":525}

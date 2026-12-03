@@ -1,0 +1,5 @@
+Convert the following question into a declarative sentence.
+
+**Question:** 
+
+**Instruction:** Please output only the declarative sentence derived from the given interrogative sentence.
